@@ -1,0 +1,12 @@
+# Corevo
+
+> Independent developer of simple, focused apps.
+
+## Products
+
+- [Teleprompter: Calm Creator](https://corevodev.com/calm-creator/): An iOS teleprompter with free Mirror mode and a one-time Pro purchase with no subscription. [App Store](https://apps.apple.com/us/app/teleprompter-calm-creator/id6837599271).
+- [TinyCompress: Photo Compressor](https://corevodev.com/tinycompress/): Make photos small enough for email & uploads.
+- [SnapShield – Auto Redact](https://corevodev.com/snapshield/): Check screenshots and documents for private information before you share them.
+- [SubClear](https://corevodev.com/subclear/): Stop getting blindsided by forgotten free trials and silent auto-renewals.
+- [Home Screen Blueprint](https://corevodev.com/home-screen-blueprint/): Organize your iPhone home screen with a clear and practical structure.
+- [Hitokoto Ema](https://ema.corevodev.com): An ema wall on the web — no comments, no likes. Write a wish, and send a quiet blessing to someone else's.

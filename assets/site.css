@@ -199,6 +199,9 @@ a:focus-visible, [tabindex]:focus-visible {
 .card-name a { text-decoration: none; }
 .card-name a:hover { text-decoration: underline; text-underline-offset: .15em; }
 .card-summary { color: var(--muted); margin-block-start: .45rem; text-wrap: pretty; }
+.card-type { color: var(--muted); font-size: .875rem; margin-block-end: .35rem; }
+.card-language { display: flex; flex-wrap: wrap; gap: 0 .75rem; }
+.card-language [aria-current] { color: var(--text); text-decoration: underline; text-underline-offset: .2em; }
 .card-actions {
   display: flex;
   flex-wrap: wrap;
@@ -290,6 +293,13 @@ a:focus-visible, [tabindex]:focus-visible {
 }
 .gallery figure { min-width: 0; scroll-snap-align: start; }
 .gallery img { width: 100%; border: 1px solid var(--line); border-radius: .875rem; background: var(--surface); }
+.gallery figcaption { margin-block-start: .5rem; color: var(--muted); font-size: .875rem; }
+.app-facts { padding-block-start: clamp(2.5rem, 6vw, 4.5rem); }
+.app-faq { padding-block: 0 clamp(2.5rem, 6vw, 4.5rem); }
+.app-specs, .app-detail-grid { display: grid; gap: .875rem; }
+.app-specs { margin-block-end: .875rem; }
+.app-specs dt, .app-detail-grid h3 { font-size: 1.125rem; font-weight: 650; }
+.app-specs dd, .app-detail-grid p { margin-block-start: .35rem; color: var(--muted); }
 .download-panel {
   display: flex;
   flex-wrap: wrap;
@@ -338,14 +348,14 @@ a:focus-visible, [tabindex]:focus-visible {
 @media (min-width: 42rem) {
   .hero-art { inset-inline-end: -1.5rem; }
   .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .app-specs, .app-detail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .gallery { grid-auto-columns: minmax(0, 1fr); padding-block-end: 0; }
   .footer-content { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (min-width: 59rem) {
-  .app-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .app-card { grid-column: span 2; }
-  .app-card:nth-child(n + 4) { grid-column: span 3; }
+  .app-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .app-specs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .app-overview { grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr); gap: clamp(1.75rem, 6vw, 5rem); }
   .gallery { grid-auto-columns: minmax(0, 20.5rem); justify-content: space-between; }
   .footer-with-privacy {
