@@ -153,6 +153,7 @@ a:focus-visible, [tabindex]:focus-visible {
   font-size: .9375rem;
   overflow-wrap: anywhere;
 }
+.home-values span { white-space: nowrap; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .625rem; margin-block-start: 1.4rem; }
 .hero-art {
   position: absolute;
