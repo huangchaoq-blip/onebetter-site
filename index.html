@@ -13,7 +13,7 @@
   <meta property="og:description" content="Simple tools for work and everyday life, built by an independent software studio in Japan.">
   <meta property="og:url" content="https://corevodev.com/">
   <meta property="og:image" content="https://corevodev.com/assets/corevo-share.jpg">
-  <meta property="og:image:alt" content="Corevo and its five app icons">
+  <meta property="og:image:alt" content="Corevo products">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Corevo — Independent Software Studio in Japan">
   <meta name="twitter:description" content="Simple tools for work and everyday life, built by an independent software studio in Japan.">
@@ -49,36 +49,53 @@
       <div class="wrap hero-content">
         <div class="hero-art" aria-hidden="true"><span></span></div>
         <h1 class="home-title" id="home-title">Corevo</h1>
-        <p class="home-intro">Simple tools for work and everyday life, built by an independent software studio in Japan.</p>
-        <p class="home-values">Independent · <span>Privacy-first</span> · <span>Simple tools</span></p>
+        <p class="home-intro">Simple software for real problems.</p>
+        <p class="home-sub">From helping businesses collect client updates to making everyday tasks easier on your iPhone.</p>
+        <p class="home-values">Independent software studio based in Japan.</p>
         <div class="hero-actions">
-          <a class="store-button primary" href="#work">Explore Products</a>
-          <a class="store-button" href="./contact/">Contact</a>
+          <a class="store-button primary" href="#work" data-track="hero_explore_products">Explore Products</a>
+          <a class="store-button" href="#apps" data-track="hero_browse_apps">Browse iPhone Apps</a>
         </div>
       </div>
     </section>
     <section class="wrap catalog" id="work" aria-labelledby="work-title">
       <h2 class="section-title" id="work-title">For Work</h2>
-      <div class="app-grid">
-          <article class="app-card" data-reveal>
-            <img class="app-icon" src="./assets/airtable-edit-links/icon.svg" alt="" width="192" height="192" decoding="async">
-            <div>
-              <div class="card-tags">
-                <span class="card-type">Web Tool · Airtable</span>
-                <span class="card-type">No Client Login · Field Whitelist</span>
-              </div>
-              <h3 class="card-name">Airtable Edit Links</h3>
-              <p class="card-summary">Let clients update only their own Airtable record through a secure link — no Airtable seat needed.</p>
-            </div>
-            <div class="card-actions">
-              <a class="store-button primary stretched-link" href="https://links.corevodev.com" aria-label="Visit Website · Airtable Edit Links">Visit Website</a>
-            </div>
-          </article>
-      </div>
+      <article class="featured-product" data-reveal>
+        <div class="featured-copy">
+          <div class="card-tags"><span class="card-type">Web Tool · Airtable</span><span class="card-type">No Client Login</span><span class="card-type">Field Whitelist</span></div>
+          <h3 class="featured-name">Airtable Edit Links</h3>
+          <p class="card-summary">Let suppliers and clients update only their own record through a secure link. No Airtable seat, no account for them, and internal fields stay hidden.</p>
+          <p class="featured-price">US$12/month · 14-day trial</p>
+          <div class="card-actions"><a class="store-button primary" href="https://links.corevodev.com/?utm_source=corevodev&amp;utm_medium=homepage&amp;utm_campaign=featured" data-track="editlinks_featured_click">Explore Airtable Edit Links</a></div>
+        </div>
+        <div class="featured-demo" aria-label="Example: a client updates only the fields you allow">
+          <p class="demo-label">Example</p>
+          <div class="demo-row"><span>Order</span><strong>#1042</strong></div>
+          <div class="demo-row editable"><span>Delivery date</span><strong>2026-12-20</strong></div>
+          <div class="demo-row editable"><span>Status</span><strong>Shipped</strong></div>
+          <div class="demo-row locked"><span>Internal cost</span><strong>Hidden</strong></div>
+          <p class="demo-note">Only the fields you choose are editable.</p>
+        </div>
+      </article>
     </section>
     <section class="wrap catalog" id="apps" aria-labelledby="apps-title">
       <h2 class="section-title" id="apps-title">Apps</h2>
       <div class="app-grid">
+          <article class="app-card" data-reveal>
+            <img class="app-icon" src="./assets/home-screen-blueprint/icon.webp" alt="" width="192" height="192" decoding="async">
+            <div>
+              <div class="card-tags">
+                <span class="card-type">iOS App</span>
+                <span class="card-type">Step-by-Step · Manual Guide</span>
+              </div>
+              <h3 class="card-name">Home Screen Blueprint</h3>
+              <p class="card-summary">Organize your iPhone home screen with a clear and practical structure.</p>
+            </div>
+            <div class="card-actions">
+              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6759029788?pt=128541614&amp;ct=website-home&amp;mt=8" aria-label="App Store · Home Screen Blueprint">App Store</a>
+              <a class="store-button stretched-link" href="./home-screen-blueprint/" aria-label="Details · Home Screen Blueprint">Details</a>
+            </div>
+          </article>
           <article class="app-card" data-reveal>
             <img class="app-icon" src="./assets/footprintmap/icon.webp" alt="" width="192" height="192" decoding="async">
             <div>
@@ -90,7 +107,8 @@
               <p class="card-summary">Walk your neighbourhood and light up the streets you have explored.</p>
             </div>
             <div class="card-actions">
-              <a class="store-button primary stretched-link" href="https://apps.apple.com/app/apple-store/id6841961380?pt=128541614&amp;ct=website&amp;mt=8" aria-label="App Store · FootprintMap: Street Star Map">App Store</a>
+              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6841961380?pt=128541614&amp;ct=website-home&amp;mt=8" aria-label="App Store · FootprintMap: Street Star Map" data-track="appstore_footprintmap">App Store</a>
+              <a class="store-button stretched-link" href="./footprintmap/" aria-label="Details · FootprintMap: Street Star Map">Details</a>
             </div>
           </article>
           <article class="app-card" data-reveal>
@@ -101,10 +119,10 @@
               <span class="card-type">Buy Once · No Subscription</span>
               </div>
               <h3 class="card-name">Teleprompter: Calm Creator</h3>
-              <p class="card-summary">A teleprompter that stays out of your way.</p>
+              <p class="card-summary">Read your script while recording. No watermark, no account, no subscription.</p>
             </div>
             <div class="card-actions">
-              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6837599271?pt=128541614&amp;ct=website&amp;mt=8" aria-label="App Store · Teleprompter: Calm Creator">App Store</a>
+              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6837599271?pt=128541614&amp;ct=website-home&amp;mt=8" aria-label="App Store · Teleprompter: Calm Creator">App Store</a>
               <a class="store-button stretched-link" href="./calm-creator/" aria-label="Details · Teleprompter: Calm Creator">Details</a>
             </div>
           </article>
@@ -119,7 +137,7 @@
               <p class="card-summary">Make photos small enough for email &amp; uploads.</p>
             </div>
             <div class="card-actions">
-              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6759763935?pt=128541614&amp;ct=website&amp;mt=8" aria-label="App Store · TinyCompress: Photo Compressor">App Store</a>
+              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6759763935?pt=128541614&amp;ct=website-home&amp;mt=8" aria-label="App Store · TinyCompress: Photo Compressor">App Store</a>
               <a class="store-button stretched-link" href="./tinycompress/" aria-label="Details · TinyCompress: Photo Compressor">Details</a>
             </div>
           </article>
@@ -134,7 +152,7 @@
               <p class="card-summary">Check screenshots and documents for private information before you share them.</p>
             </div>
             <div class="card-actions">
-              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6759856328?pt=128541614&amp;ct=website&amp;mt=8" aria-label="App Store · SnapShield – Auto Redact">App Store</a>
+              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6759856328?pt=128541614&amp;ct=website-home&amp;mt=8" aria-label="App Store · SnapShield – Auto Redact">App Store</a>
               <a class="store-button stretched-link" href="./snapshield/" aria-label="Details · SnapShield – Auto Redact">Details</a>
             </div>
           </article>
@@ -149,23 +167,8 @@
               <p class="card-summary">Stop getting blindsided by forgotten free trials and silent auto-renewals.</p>
             </div>
             <div class="card-actions">
-              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6759213403?pt=128541614&amp;ct=website&amp;mt=8" aria-label="App Store · SubClear">App Store</a>
+              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6759213403?pt=128541614&amp;ct=website-home&amp;mt=8" aria-label="App Store · SubClear">App Store</a>
               <a class="store-button stretched-link" href="./subclear/" aria-label="Details · SubClear">Details</a>
-            </div>
-          </article>
-          <article class="app-card" data-reveal>
-            <img class="app-icon" src="./assets/home-screen-blueprint/icon.webp" alt="" width="192" height="192" decoding="async">
-            <div>
-              <div class="card-tags">
-                <span class="card-type">iOS App</span>
-                <span class="card-type">Step-by-Step · Manual Guide</span>
-              </div>
-              <h3 class="card-name">Home Screen Blueprint</h3>
-              <p class="card-summary">Organize your iPhone home screen with a clear and practical structure.</p>
-            </div>
-            <div class="card-actions">
-              <a class="store-button primary" href="https://apps.apple.com/app/apple-store/id6759029788?pt=128541614&amp;ct=website&amp;mt=8" aria-label="App Store · Home Screen Blueprint">App Store</a>
-              <a class="store-button stretched-link" href="./home-screen-blueprint/" aria-label="Details · Home Screen Blueprint">Details</a>
             </div>
           </article>
           <article class="app-card" id="hitokoto-ema" data-reveal>
@@ -211,9 +214,11 @@
         <div class="footer-links">
           <a href="./privacy/calm-creator/">Calm Creator</a>
           <a href="./privacy/tinycompress/">TinyCompress</a>
-          <a href="./privacy/">SnapShield</a>
+          <a href="./privacy/snapshield/">SnapShield</a>
           <a href="https://subclear-legal.pages.dev/privacy">SubClear</a>
           <a href="https://home-screen-blueprint-site.vercel.app/#privacy">Home Screen Blueprint</a>
+          <a href="./footprintmap/privacy/">FootprintMap</a>
+          <a href="https://links.corevodev.com/privacy">Airtable Edit Links</a>
           <a href="https://ema.corevodev.com/privacy">Hitokoto Ema</a>
         </div>
       </nav>
