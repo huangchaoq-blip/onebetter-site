@@ -4,16 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <title>Corevo — Independent App Developer</title>
-  <meta name="description" content="Independent developer of simple, focused apps.">
+  <title>Corevo — Independent Software Studio in Japan</title>
+  <meta name="description" content="Simple tools for work and everyday life, built by an independent software studio in Japan.">
   <link rel="canonical" href="https://corevodev.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Corevo">
-  <meta property="og:title" content="Corevo — Independent App Developer">
-  <meta property="og:description" content="Independent developer of simple, focused apps.">
+  <meta property="og:title" content="Corevo — Independent Software Studio in Japan">
+  <meta property="og:description" content="Simple tools for work and everyday life, built by an independent software studio in Japan.">
   <meta property="og:url" content="https://corevodev.com/">
   <meta property="og:image" content="https://corevodev.com/assets/corevo-share.jpg">
   <meta property="og:image:alt" content="Corevo and its five app icons">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Corevo — Independent Software Studio in Japan">
+  <meta name="twitter:description" content="Simple tools for work and everyday life, built by an independent software studio in Japan.">
+  <meta name="twitter:image" content="https://corevodev.com/assets/corevo-share.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Corevo",
+    "url": "https://corevodev.com/",
+    "email": "support@corevodev.com",
+    "sameAs": ["https://x.com/corevodev", "https://note.com/corevodev"]
+  }
+  </script>
   <link rel="stylesheet" href="./assets/site.css">
   <script src="./assets/site.js" defer></script>
 </head>
@@ -23,6 +37,7 @@
     <div class="wrap header-content">
       <a class="brand" href="./" aria-current="page"><span class="brand-mark" aria-hidden="true"></span>Corevo</a>
       <nav class="header-nav" aria-label="Main navigation">
+        <a href="#work">For Work</a>
         <a href="#apps">Apps</a>
         <a href="https://x.com/corevodev">@corevodev</a>
         <a href="./contact/">Contact</a>
@@ -34,17 +49,50 @@
       <div class="wrap hero-content">
         <div class="hero-art" aria-hidden="true"><span></span></div>
         <h1 class="home-title" id="home-title">Corevo</h1>
-        <p class="home-intro">Independent developer of simple, focused apps.</p>
-        <p class="home-values">Independent · <span>Privacy-first</span> · <span>No accounts</span></p>
+        <p class="home-intro">Simple tools for work and everyday life, built by an independent software studio in Japan.</p>
+        <p class="home-values">Independent · <span>Privacy-first</span> · <span>Simple tools</span></p>
         <div class="hero-actions">
-          <a class="store-button primary" href="#apps">Explore Apps</a>
+          <a class="store-button primary" href="#work">Explore Products</a>
           <a class="store-button" href="./contact/">Contact</a>
         </div>
+      </div>
+    </section>
+    <section class="wrap catalog" id="work" aria-labelledby="work-title">
+      <h2 class="section-title" id="work-title">For Work</h2>
+      <div class="app-grid">
+          <article class="app-card" data-reveal>
+            <img class="app-icon" src="./assets/airtable-edit-links/icon.svg" alt="" width="192" height="192" decoding="async">
+            <div>
+              <div class="card-tags">
+                <span class="card-type">Web Tool · Airtable</span>
+                <span class="card-type">No Client Login · Field Whitelist</span>
+              </div>
+              <h3 class="card-name">Airtable Edit Links</h3>
+              <p class="card-summary">Let clients update only their own Airtable record through a secure link — no Airtable seat needed.</p>
+            </div>
+            <div class="card-actions">
+              <a class="store-button primary stretched-link" href="https://links.corevodev.com" aria-label="Visit Website · Airtable Edit Links">Visit Website</a>
+            </div>
+          </article>
       </div>
     </section>
     <section class="wrap catalog" id="apps" aria-labelledby="apps-title">
       <h2 class="section-title" id="apps-title">Apps</h2>
       <div class="app-grid">
+          <article class="app-card" data-reveal>
+            <img class="app-icon" src="./assets/footprintmap/icon.webp" alt="" width="192" height="192" decoding="async">
+            <div>
+              <div class="card-tags">
+                <span class="card-type">iOS App</span>
+                <span class="card-type">On-Device · No Location Server</span>
+              </div>
+              <h3 class="card-name">FootprintMap: Street Star Map</h3>
+              <p class="card-summary">Walk your neighbourhood and light up the streets you have explored.</p>
+            </div>
+            <div class="card-actions">
+              <a class="store-button primary stretched-link" href="https://apps.apple.com/app/apple-store/id6841961380?pt=128541614&amp;ct=website&amp;mt=8" aria-label="App Store · FootprintMap: Street Star Map">App Store</a>
+            </div>
+          </article>
           <article class="app-card" data-reveal>
             <img class="app-icon" src="./assets/calm-creator/icon.webp" alt="" width="192" height="192" decoding="async">
             <div>
@@ -172,6 +220,7 @@
       <div class="footer-end">
         <nav class="footer-links" aria-label="Footer navigation">
           <a href="./contact/">Contact</a>
+          <a href="mailto:support@corevodev.com">support@corevodev.com</a>
         </nav>
         <p class="footer-copyright">© 2026 Corevo</p>
       </div>

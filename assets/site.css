@@ -184,7 +184,7 @@ a:focus-visible, [tabindex]:focus-visible {
 .hero-art span { inset: 39%; opacity: .84; box-shadow: 0 0 2.5rem var(--glow), inset 0 0 2rem var(--glow); }
 
 .catalog { padding-block: clamp(2.75rem, 5.5vw, 4.75rem) clamp(3.5rem, 7vw, 6rem); }
-#apps { scroll-margin-block-start: 6.5rem; }
+#work, #apps { scroll-margin-block-start: 6.5rem; }
 .section-title {
   margin-block-end: 1.25rem;
   font-size: clamp(1.5rem, 3.2vw, 2.25rem);
