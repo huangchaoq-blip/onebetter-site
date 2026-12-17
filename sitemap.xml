@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://corevodev.com/</loc></url>
+  <url><loc>https://corevodev.com/books/</loc></url>
+  <url><loc>https://corevodev.com/books/ep01/</loc></url>
+  <url><loc>https://corevodev.com/books/ep02/</loc></url>
+  <url><loc>https://corevodev.com/books/ep03/</loc></url>
+  <url><loc>https://corevodev.com/books/ep04/</loc></url>
+  <url><loc>https://corevodev.com/books/ep05/</loc></url>
   <url><loc>https://corevodev.com/calm-creator/</loc></url>
   <url><loc>https://corevodev.com/contact/</loc></url>
   <url><loc>https://corevodev.com/fixed/</loc></url>
